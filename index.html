@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>아산·천안 대학가 단골 맛집·카페 5선 | 리뉴얼 &amp; 예약 가이드</title>
+  <meta name="description" content="아산 탕정과 천안 안서동·신부동 대학가 단골 맛집·카페 5곳의 핵심 장단점 비교, 공간·메뉴 리뉴얼 포인트, 네이버 예약 바로가기" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+  <style>
+    :root {
+      --bg-dark: #0F172A;
+      --bg-dark-2: #1E293B;
+      --bg-light: #F8FAFC;
+      --surface: #FFFFFF;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+      --accent: #E11D48;
+      --accent-hover: #BE123C;
+      --accent-soft: #FFF1F2;
+      --naver: #03C75A;
+      --naver-hover: #02B150;
+      --pro-bg: #ECFDF5;
+      --pro-text: #065F46;
+      --con-bg: #FFF1F2;
+      --con-text: #9F1239;
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 14px 32px rgba(15, 23, 42, 0.09);
+      --transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      color: var(--text-main);
+      background-color: var(--surface);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      box-shadow: 0 0 12px rgba(225, 29, 72, 0.75);
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 14px;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .nav-menu a:hover {
+      color: #FFFFFF;
+    }
+
+    .nav-cta {
+      padding: 9px 16px;
+      border-radius: 8px;
+      background-color: var(--naver);
+      color: #FFFFFF !important;
+      font-weight: 700 !important;
+    }
+
+    .nav-cta:hover {
+      background-color: var(--naver-hover);
+    }
+
+    /* Hero with Main Background Image */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(circle at 85% 20%, rgba(225, 29, 72, 0.22) 0%, transparent 48%),
+                  radial-gradient(circle at 15% 80%, rgba(3, 199, 90, 0.14) 0%, transparent 50%),
+                  linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-dark-2) 100%);
+      color: #FFFFFF;
+      padding: 104px 0 96px;
+    }
+
+    .hero-bg-slot {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background-image: url('./hero.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .hero-bg-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        105deg,
+        rgba(15, 23, 42, 0.9) 0%,
+        rgba(15, 23, 42, 0.74) 55%,
+        rgba(30, 41, 59, 0.58) 100%
+      );
+      pointer-events: none;
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-inner {
+      max-width: 780px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 13px;
+      font-weight: 600;
+      color: #FDA4AF;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 4.8vw, 50px);
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+      word-break: keep-all;
+    }
+
+    .hero h1 span {
+      color: #FB7185;
+    }
+
+    .hero-desc {
+      font-size: clamp(16px, 1.8vw, 18px);
+      color: rgba(255, 255, 255, 0.82);
+      line-height: 1.65;
+      margin-bottom: 34px;
+      word-break: keep-all;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 44px;
+    }
+
+    .btn-hero-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 26px;
+      border-radius: 12px;
+      background-color: var(--accent);
+      color: #FFFFFF;
+      font-size: 16px;
+      font-weight: 700;
+      transition: var(--transition);
+      box-shadow: 0 8px 24px rgba(225, 29, 72, 0.35);
+    }
+
+    .btn-hero-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-hero-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 24px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #FFFFFF;
+      font-size: 16px;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .btn-hero-secondary:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 22px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+
+    .stat-box span {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* Section Base */
+    section {
+      padding: 96px 0;
+    }
+
+    .section-head {
+      margin-bottom: 44px;
+    }
+
+    .section-head.center {
+      text-align: center;
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(26px, 3.4vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.3;
+      margin-bottom: 12px;
+      word-break: keep-all;
+    }
+
+    .section-sub {
+      font-size: 16px;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    /* Filter Bar */
+    .spots-section {
+      background-color: var(--bg-light);
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .filter-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background-color: #FFFFFF;
+      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--text-main);
+      color: var(--text-main);
+    }
+
+    .filter-btn.active {
+      background-color: var(--bg-dark);
+      border-color: var(--bg-dark);
+      color: #FFFFFF;
+    }
+
+    /* Spot Cards with Right Photo Slot */
+    .spot-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .spot-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 1fr 270px;
+      gap: 28px;
+      align-items: stretch;
+      transition: var(--transition);
+    }
+
+    .spot-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: #CBD5E1;
+    }
+
+    .spot-card.hidden {
+      display: none;
+    }
+
+    .spot-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .spot-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .spot-num {
+      padding: 4px 10px;
+      border-radius: 7px;
+      background-color: var(--bg-dark);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .spot-title {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+
+    .spot-area {
+      font-size: 13px;
+      font-weight: 600;
+      color: #64748B;
+      background-color: #F1F5F9;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .pros-cons-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 14px;
+    }
+
+    .pc-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 15px;
+      word-break: keep-all;
+    }
+
+    .tag-pill {
+      flex-shrink: 0;
+      padding: 2px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .tag-pill.pro {
+      background-color: var(--pro-bg);
+      color: var(--pro-text);
+    }
+
+    .tag-pill.con {
+      background-color: var(--con-bg);
+      color: var(--con-text);
+    }
+
+    .spot-bottom-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .renewal-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      word-break: keep-all;
+    }
+
+    .btn-naver {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background-color: var(--naver);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: var(--transition);
+      box-shadow: 0 6px 16px rgba(3, 199, 90, 0.25);
+    }
+
+    .btn-naver:hover {
+      background-color: var(--naver-hover);
+      transform: translateY(-2px);
+    }
+
+    .naver-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      background-color: #FFFFFF;
+      color: var(--naver);
+      font-weight: 900;
+      font-size: 12px;
+    }
+
+    /* 우측 매장 사진 영역 */
+    .spot-photo-slot {
+      position: relative;
+      width: 100%;
+      min-height: 196px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background-color: #F1F5F9;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .spot-photo-slot img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-placeholder {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px;
+      gap: 6px;
+      color: var(--text-muted);
+    }
+
+    .spot-photo-slot.is-fallback .photo-placeholder {
+      display: flex;
+    }
+
+    .photo-placeholder-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background-color: #E2E8F0;
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .photo-placeholder strong {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .photo-placeholder span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Renewal Strategy Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .pillar-card {
+      padding: 28px;
+      border-radius: var(--radius-lg);
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      transition: var(--transition);
+    }
+
+    .pillar-card:hover {
+      background-color: #FFFFFF;
+      border-color: #CBD5E1;
+      box-shadow: var(--shadow-md);
+    }
+
+    .pillar-step {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+    }
+
+    .pillar-card h3 {
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      word-break: keep-all;
+    }
+
+    .pillar-card p {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    /* FAQ with native details & summary */
+    .faq-section {
+      background-color: var(--bg-light);
+    }
+
+    .faq-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    details.faq-box {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    details.faq-box[open] {
+      border-color: #CBD5E1;
+      box-shadow: var(--shadow-sm);
+    }
+
+    summary.faq-q {
+      list-style: none;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 700;
+      user-select: none;
+      word-break: keep-all;
+    }
+
+    summary.faq-q::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-plus {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: #F1F5F9;
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      flex-shrink: 0;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    details.faq-box[open] .faq-plus {
+      transform: rotate(45deg);
+      background-color: var(--bg-dark);
+      color: #FFFFFF;
+    }
+
+    .faq-a {
+      padding: 16px 24px 22px;
+      border-top: 1px solid #F1F5F9;
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    /* Bottom CTA */
+    .bottom-cta {
+      background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-dark-2) 100%);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 84px 0;
+    }
+
+    .bottom-cta h2 {
+      font-size: clamp(26px, 3.6vw, 38px);
+      font-weight: 800;
+      margin-bottom: 14px;
+      word-break: keep-all;
+    }
+
+    .bottom-cta p {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.78);
+      max-width: 600px;
+      margin: 0 auto 30px;
+      word-break: keep-all;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #090D16;
+      color: rgba(255, 255, 255, 0.65);
+      padding: 36px 0;
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    /* Mobile Fixed Bottom Bar */
+    .mobile-bottom-bar {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .spot-card {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 18px;
+      }
+
+      .spot-photo-slot {
+        order: -1;
+        min-height: 200px;
+      }
+
+      .btn-naver {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 680px) {
+      body {
+        padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .nav-menu li:not(:last-child) {
+        display: none;
+      }
+
+      .hero {
+        padding: 72px 0 68px;
+      }
+
+      .hero-stats {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      section {
+        padding: 68px 0;
+      }
+
+      .mobile-bottom-bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1100;
+        display: grid;
+        grid-template-columns: 1.4fr 1fr;
+        gap: 10px;
+        padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+        background: rgba(15, 23, 42, 0.95);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+      }
+
+      .mobile-bottom-bar a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 46px;
+        border-radius: 10px;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .mobile-bar-naver {
+        background-color: var(--naver);
+        color: #FFFFFF;
+      }
+
+      .mobile-bar-list {
+        background-color: rgba(255, 255, 255, 0.14);
+        color: #FFFFFF;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>아산·천안 캠퍼스 상권 가이드</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#spots">단골 맛집·카페 5선</a></li>
+        <li><a href="#renewal">리뉴얼 포인트</a></li>
+        <li><a href="#faq">이용 안내 FAQ</a></li>
+        <li><a href="https://m.booking.naver.com/" target="_blank" rel="noopener noreferrer" class="nav-cta">네이버 예약 바로가기</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero (./hero.jpg 상대경로 연결) -->
+  <section class="hero" id="top">
+    <div class="hero-bg-slot" style="background-image: url('./hero.jpg');" aria-label="메인 배경 사진"></div>
+    <div class="hero-bg-overlay"></div>
+
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-eyebrow">아산(탕정·선문대) · 천안(안서동·신부동) 상권 큐레이션</div>
+        <h1>학교 근처 단골 맛집·카페 5곳,<br /><span>장단점 비교부터 네이버 예약까지</span></h1>
+        <p class="hero-desc">
+          점심 식사, 시험 기간 카공, 개강·종강 모임까지 학생과 교직원이 자주 찾는 아산·천안 대표 상권 매장 5곳의 핵심 장단점과 공간·운영 리뉴얼 포인트를 한 페이지에 정리했습니다.
+        </p>
+        <div class="hero-actions">
+          <a href="#spots" class="btn-hero-primary">5곳 리스트 &amp; 예약 링크 보기 ↓</a>
+          <a href="https://m.booking.naver.com/" target="_blank" rel="noopener noreferrer" class="btn-hero-secondary">네이버 예약 통합 홈 열기 →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <strong>아산 3곳 · 천안 2곳</strong>
+            <span>탕정·안서동·신부동 핵심 대학가</span>
+          </div>
+          <div class="stat-box">
+            <strong>장단점 1줄 비교</strong>
+            <span>방문 목적별 실패 없는 선택</span>
+          </div>
+          <div class="stat-box">
+            <strong>네이버 예약 직연결</strong>
+            <span>피크타임 웨이팅 최소화</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 Spots List -->
+  <section class="spots-section" id="spots">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-label">CURATED 5 SPOTS</span>
+        <h2 class="section-title">학교 근처 단골 맛집·카페 5선</h2>
+        <p class="section-sub">지역 필터로 원하는 상권만 모아보고, 각 매장 우측 대표 사진과 네이버 예약 버튼을 확인하세요.</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="상권 지역 필터">
+        <button type="button" class="filter-btn active" data-filter="all">전체 보기 (5)</button>
+        <button type="button" class="filter-btn" data-filter="asan">아산 탕정 상권 (3)</button>
+        <button type="button" class="filter-btn" data-filter="cheonan">천안 안서·신부 상권 (2)</button>
+      </div>
+
+      <div class="spot-list">
+        <!-- Spot 1: ./item1.jpg -->
+        <article class="spot-card" data-region="asan">
+          <div class="spot-info">
+            <div>
+              <div class="spot-top">
+                <span class="spot-num">01</span>
+                <h3 class="spot-title">탕정 화덕파스타 &amp; 리조또 키친</h3>
+                <span class="spot-area">아산 탕정 · 선문대 인근</span>
+              </div>
+              <div class="pros-cons-list">
+                <div class="pc-row">
+                  <span class="tag-pill pro">장점</span>
+                  <span>학생 2~3인 세트 가성비가 뛰어나고 테이블 간격이 넓어 모임하기 좋습니다.</span>
+                </div>
+                <div class="pc-row">
+                  <span class="tag-pill con">단점</span>
+                  <span>점심 피크(12~13시)에는 대기 줄이 길어 사전 예약 없이는 즉시 입장이 어렵습니다.</span>
+                </div>
+              </div>
+            </div>
+            <div class="spot-bottom-actions">
+              <div class="renewal-note">리뉴얼: QR 선결제 · 점심 예약 슬롯 분리</div>
+              <a class="btn-naver" href="https://m.booking.naver.com/" target="_blank" rel="noopener noreferrer">
+                <span class="naver-badge">N</span>
+                <span>네이버 예약하기</span>
+              </a>
+            </div>
+          </div>
+          <div class="spot-photo-slot">
+            <img src="./item1.jpg" alt="01 탕정 화덕파스타 & 리조또 키친 대표 사진" onerror="this.style.display='none'; this.parentElement.classList.add('is-fallback');" />
+            <div class="photo-placeholder">
+              <div class="photo-placeholder-icon">01</div>
+              <strong>item1.jpg</strong>
+              <span>같은 폴더에 item1.jpg를 넣어주세요</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 2: ./item2.jpg -->
+        <article class="spot-card" data-region="asan">
+          <div class="spot-info">
+            <div>
+              <div class="spot-top">
+                <span class="spot-num">02</span>
+                <h3 class="spot-title">탕정 숯불직화 제육·덮밥</h3>
+                <span class="spot-area">아산 탕정 · 대학로 상권</span>
+              </div>
+              <div class="pros-cons-list">
+                <div class="pc-row">
+                  <span class="tag-pill pro">장점</span>
+                  <span>주문 후 5분 내로 음식이 나오는 빠른 회전율과 든든한 1인 정식 구성이 강점입니다.</span>
+                </div>
+                <div class="pc-row">
+                  <span class="tag-pill con">단점</span>
+                  <span>1~2인 바 테이블 비중이 높아 5인 이상 단체 회식 자리로는 다소 협소합니다.</span>
+                </div>
+              </div>
+            </div>
+            <div class="spot-bottom-actions">
+              <div class="renewal-note">리뉴얼: 1인 혼밥 좌석 파티션 · 픽업 동선 분리</div>
+              <a class="btn-naver" href="https://m.booking.naver.com/" target="_blank" rel="noopener noreferrer">
+                <span class="naver-badge">N</span>
+                <span>네이버 예약하기</span>
+              </a>
+            </div>
+          </div>
+          <div class="spot-photo-slot">
+            <img src="./item2.jpg" alt="02 탕정 숯불직화 제육·덮밥 대표 사진" onerror="this.style.display='none'; this.parentElement.classList.add('is-fallback');" />
+            <div class="photo-placeholder">
+              <div class="photo-placeholder-icon">02</div>
+              <strong>item2.jpg</strong>
+              <span>같은 폴더에 item2.jpg를 넣어주세요</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 3: ./item3.jpg -->
+        <article class="spot-card" data-region="asan">
+          <div class="spot-info">
+            <div>
+              <div class="spot-top">
+                <span class="spot-num">03</span>
+                <h3 class="spot-title">로스터리 카페 브릭스 탕정</h3>
+                <span class="spot-area">아산 탕정 · 캠퍼스 생활권</span>
+              </div>
+              <div class="pros-cons-list">
+                <div class="pc-row">
+                  <span class="tag-pill pro">장점</span>
+                  <span>전 좌석 콘센트와 스터디존이 분리되어 있어 노트북 작업과 팀플에 최적화되어 있습니다.</span>
+                </div>
+                <div class="pc-row">
+                  <span class="tag-pill con">단점</span>
+                  <span>시험 기간에는 좌석 점유 시간이 길어 오후 시간대 빈자리를 찾기 어렵습니다.</span>
+                </div>
+              </div>
+            </div>
+            <div class="spot-bottom-actions">
+              <div class="renewal-note">리뉴얼: 팀플룸 시간제 예약 · 카공/대화존 분리</div>
+              <a class="btn-naver" href="https://m.booking.naver.com/" target="_blank" rel="noopener noreferrer">
+                <span class="naver-badge">N</span>
+                <span>네이버 예약하기</span>
+              </a>
+            </div>
+          </div>
+          <div class="spot-photo-slot">
+            <img src="./item3.jpg" alt="03 로스터리 카페 브릭스 탕정 대표 사진" onerror="this.style.display='none'; this.parentElement.classList.add('is-fallback');" />
+            <div class="photo-placeholder">
+              <div class="photo-placeholder-icon">03</div>
+              <strong>item3.jpg</strong>
+              <span>같은 폴더에 item3.jpg를 넣어주세요</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 4: ./item4.jpg -->
+        <article class="spot-card" data-region="cheonan">
+          <div class="spot-info">
+            <div>
+              <div class="spot-top">
+                <span class="spot-num">04</span>
+                <h3 class="spot-title">천호지 레이크뷰 브런치 카페</h3>
+                <span class="spot-area">천안 안서동 · 천호지 인근</span>
+              </div>
+              <div class="pros-cons-list">
+                <div class="pc-row">
+                  <span class="tag-pill pro">장점</span>
+                  <span>호수 전망 통창과 루프탑 좌석 덕분에 개강·종강 시즌 모임과 사진 촬영 만족도가 높습니다.</span>
+                </div>
+                <div class="pc-row">
+                  <span class="tag-pill con">단점</span>
+                  <span>주말 및 공휴일 오후에는 주차 공간이 금세 만차되어 대중교통 이용이 편합니다.</span>
+                </div>
+              </div>
+            </div>
+            <div class="spot-bottom-actions">
+              <div class="renewal-note">리뉴얼: 창가·루프탑 지정석 예약 · 평일 브런치 세트</div>
+              <a class="btn-naver" href="https://m.booking.naver.com/" target="_blank" rel="noopener noreferrer">
+                <span class="naver-badge">N</span>
+                <span>네이버 예약하기</span>
+              </a>
+            </div>
+          </div>
+          <div class="spot-photo-slot">
+            <img src="./item4.jpg" alt="04 천호지 레이크뷰 브런치 카페 대표 사진" onerror="this.style.display='none'; this.parentElement.classList.add('is-fallback');" />
+            <div class="photo-placeholder">
+              <div class="photo-placeholder-icon">04</div>
+              <strong>item4.jpg</strong>
+              <span>같은 폴더에 item4.jpg를 넣어주세요</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 5: ./item5.jpg -->
+        <article class="spot-card" data-region="cheonan">
+          <div class="spot-info">
+            <div>
+              <div class="spot-top">
+                <span class="spot-num">05</span>
+                <h3 class="spot-title">신부동 숙성 삼겹·목살 전문점</h3>
+                <span class="spot-area">천안 신부동 · 터미널·대학가</span>
+              </div>
+              <div class="pros-cons-list">
+                <div class="pc-row">
+                  <span class="tag-pill pro">장점</span>
+                  <span>직원이 직접 구워주는 그릴링 서비스와 단체 룸 완비로 동아리·학과 회식에 적합합니다.</span>
+                </div>
+                <div class="pc-row">
+                  <span class="tag-pill con">단점</span>
+                  <span>저녁 6시 이후 워크인 방문 시 웨이팅이 잦아 네이버 사전 예약이 필수입니다.</span>
+                </div>
+              </div>
+            </div>
+            <div class="spot-bottom-actions">
+              <div class="renewal-note">리뉴얼: 8~20인 단체 룸 예약 · 하향식 덕트 교체</div>
+              <a class="btn-naver" href="https://m.booking.naver.com/" target="_blank" rel="noopener noreferrer">
+                <span class="naver-badge">N</span>
+                <span>네이버 예약하기</span>
+              </a>
+            </div>
+          </div>
+          <div class="spot-photo-slot">
+            <img src="./item5.jpg" alt="05 신부동 숙성 삼겹·목살 전문점 대표 사진" onerror="this.style.display='none'; this.parentElement.classList.add('is-fallback');" />
+            <div class="photo-placeholder">
+              <div class="photo-placeholder-icon">05</div>
+              <strong>item5.jpg</strong>
+              <span>같은 폴더에 item5.jpg를 넣어주세요</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Renewal Strategy -->
+  <section id="renewal">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-label">RENEWAL INSIGHTS</span>
+        <h2 class="section-title">대학가 단골 매장이 살아남는 리뉴얼 3가지 기준</h2>
+        <p class="section-sub">재방문율을 높이는 대학가 매장들의 공통적인 공간·메뉴·예약 개선 방향입니다.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <span class="pillar-step">POINT 01 · 공간 분리</span>
+          <h3>1인 혼밥·카공석과 단체 모임석의 명확한 조닝</h3>
+          <p>공강 시간 혼자 빠르게 식사하거나 노트북을 쓰는 학생과 학과·동아리 단체 손님의 동선을 분리하면 양쪽 모두의 체류 만족도가 올라갑니다.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-step">POINT 02 · 메뉴 구성</span>
+          <h3>1인 정식부터 3~4인 가성비 세트까지 인원별 최적화</h3>
+          <p>단품 위주 메뉴판에서 벗어나 방문 인원수에 맞춘 세트 구성과 빠른 조리 코스를 도입하면 피크타임 회전율과 객단가를 함께 개선할 수 있습니다.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-step">POINT 03 · 예약 전환</span>
+          <h3>피크타임 웨이팅을 줄이는 네이버 사전 예약 연동</h3>
+          <p>점심 12시와 저녁 6시 집중 시간대에 단체석·팀플룸·창가석을 네이버 예약으로 미리 배정하면 헛걸음을 줄이고 안정적인 좌석 운영이 가능합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">자주 묻는 질문</h2>
+        <p class="section-sub">이미지 파일 배치 및 네이버 예약 연결 안내입니다.</p>
+      </div>
+
+      <div class="faq-wrap">
+        <details class="faq-box" open>
+          <summary class="faq-q">
+            <span>Q1. 이미지 파일들은 어느 폴더에 두면 되나요?</span>
+            <span class="faq-plus">+</span>
+          </summary>
+          <div class="faq-a">
+            <code>index.html</code>과 같은 폴더에 <code>hero.jpg</code>, <code>item1.jpg</code>, <code>item2.jpg</code>, <code>item3.jpg</code>, <code>item4.jpg</code>, <code>item5.jpg</code> 파일을 두면 상대경로(<code>./hero.jpg</code>, <code>./item1.jpg</code>~<code>./item5.jpg</code>)로 자동 연결됩니다.
+          </div>
+        </details>
+
+        <details class="faq-box">
+          <summary class="faq-q">
+            <span>Q2. 네이버 예약하기 버튼을 누르면 어디로 이동하나요?</span>
+            <span class="faq-plus">+</span>
+          </summary>
+          <div class="faq-a">
+            각 매장 카드의 「네이버 예약하기」 버튼을 누르면 네이버 예약 공식 페이지(<code>https://m.booking.naver.com/</code>)가 새 탭으로 열립니다. 개별 매장의 고유 네이버 예약 URL이 있다면 각 버튼의 <code>href</code> 속성만 교체하여 바로 연동할 수 있습니다.
+          </div>
+        </details>
+
+        <details class="faq-box">
+          <summary class="faq-q">
+            <span>Q3. 아산과 천안 매장을 지역별로 따로 볼 수 있나요?</span>
+            <span class="faq-plus">+</span>
+          </summary>
+          <div class="faq-a">
+            상단 「학교 근처 단골 맛집·카페 5선」 섹션의 지역 필터 버튼(전체 보기 / 아산 탕정 상권 / 천안 안서·신부 상권)을 클릭하면 원하는 지역 매장만 즉시 골라볼 수 있습니다.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA -->
+  <section class="bottom-cta">
+    <div class="container">
+      <h2>피크타임 웨이팅 없이 바로 자리를 예약하세요</h2>
+      <p>점심 모임, 팀플 스터디, 단체 회식 일정이 정해졌다면 네이버 예약 페이지에서 간편하게 방문 시간을 확인해 보세요.</p>
+      <a href="https://m.booking.naver.com/" target="_blank" rel="noopener noreferrer" class="btn-hero-primary">네이버 예약 바로가기 →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div><strong>아산·천안 대학가 단골 맛집·카페 5선 큐레이션 랜딩 페이지</strong></div>
+      <div>※ 본 페이지는 아산(탕정)·천안(안서동·신부동) 대학가 대표 상권 유형을 기반으로 작성된 안내 페이지이며, 「네이버 예약하기」 클릭 시 네이버 예약 공식 사이트로 연결됩니다.</div>
+    </div>
+  </footer>
+
+  <!-- Mobile Fixed Bottom Bar -->
+  <div class="mobile-bottom-bar" role="region" aria-label="모바일 빠른 이동">
+    <a href="https://m.booking.naver.com/" target="_blank" rel="noopener noreferrer" class="mobile-bar-naver">네이버 예약 바로가기</a>
+    <a href="#spots" class="mobile-bar-list">5곳 리스트 보기</a>
+  </div>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const spotCards = document.querySelectorAll('.spot-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+        spotCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-region') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
